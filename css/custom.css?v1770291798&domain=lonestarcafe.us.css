@@ -1,0 +1,2876 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap");
+/*
+Heading fonts: Open Sans, sans-serif
+Body fonts: Open Sans, sans-serif
+Subheading fonts: Open Sans, sans-serif
+Navigtion fonts: Open Sans, sans-serif
+Button fonts: Open Sans, sans-serif
+*/
+/* Custom style */
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Open Sans", sans-serif;
+}
+
+p {
+  font-weight: 400;
+}
+
+/* NAV_V8 navigation with centered logo */
+.navbar-regular.nav-v8 .navbar-nav > li > a,
+.nav-v8 li.drop-down-link div.drop-down {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 1.2em;
+  padding: 0 7px;
+  text-transform: uppercase;
+}
+
+.navbar.nav-v8 .social-square .contact-icon:hover i {
+  color: #fff;
+}
+
+.nav-v8 .navbar-tabs {
+  margin-top: 0;
+}
+
+.nav-v8 .nav-tab {
+  -webkit-box-flex: 0;
+      -ms-flex-positive: 0;
+          flex-grow: 0;
+  -ms-flex-negative: 1;
+      flex-shrink: 1;
+  -ms-flex-preferred-size: auto;
+      flex-basis: auto;
+}
+
+.navbar.nav-v8 .navbar-nav > li {
+  text-align: center;
+}
+
+li.drop-down-link .sub-menu {
+  margin-top: 6px;
+  text-align: center;
+}
+
+.nav-v8 .logo-holder {
+  -webkit-box-ordinal-group: 2;
+  -ms-flex-order: 2;
+      order: 2;
+}
+
+.navbar.nav-v8 li.nav-tab {
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+
+.navbar.nav-v8.nav-top .desktop-navigation .navbar-nav {
+  opacity: 0;
+  -webkit-transition: opacity 0.2s linear 0.3s;
+  transition: opacity 0.2s linear 0.3s;
+}
+
+.nav-v8 .desktop-navigation .logo-holder {
+  -ms-flex-item-align: start;
+      align-self: flex-start;
+  height: auto;
+  -ms-flex-preferred-size: 180px;
+      flex-basis: 180px;
+}
+
+.nav-v8.nav-scroll .desktop-navigation .logo-holder {
+  -ms-flex-preferred-size: 144px;
+      flex-basis: 144px;
+}
+
+/* END NAV_V8 navigation with centered logo */
+/* cta tabs style */
+.navbar .navbar-nav > li.cta-nav-tab::after {
+  background-color: #fff;
+  border-color: #000;
+}
+
+.navbar .navbar-nav > li.cta-nav-tab > a {
+  color: #000 !important;
+  text-transform: uppercase !important;
+}
+
+.navbar.nav-scroll .navbar-nav > li.cta-nav-tab::after {
+  background-color: #fff;
+  border-color: #000;
+}
+
+.navbar.nav-scroll .navbar-nav > li.cta-nav-tab > a {
+  color: #000 !important;
+}
+
+.drink-menu .navbar .navbar-nav > li.cta-nav-tab::after {
+  background-color: #fff;
+  border-color: #000;
+}
+
+.drink-menu .navbar .navbar-nav > li.cta-nav-tab > a {
+  color: #000 !important;
+}
+
+.drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab::after {
+  background-color: #fff;
+  border-color: #000;
+}
+
+.drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab > a {
+  color: #000 !important;
+}
+
+/* cta tabs hover settings */
+.navbar .navbar-nav > li.cta-nav-tab:hover::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.navbar .navbar-nav > li.cta-nav-tab:hover > a {
+  color: #FFF !important;
+}
+
+.navbar.nav-scroll .navbar-nav > li.cta-nav-tab:hover::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.navbar.nav-scroll .navbar-nav > li.cta-nav-tab:hover > a {
+  color: #FFF !important;
+}
+
+.drink-menu .navbar .navbar-nav > li.cta-nav-tab:hover::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.drink-menu .navbar .navbar-nav > li.cta-nav-tab:hover > a {
+  color: #FFF !important;
+}
+
+.drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab:hover::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab:hover > a {
+  color: #FFF !important;
+}
+
+/* cta tabs active settings */
+.navbar .navbar-nav > li.cta-nav-tab.active::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.navbar .navbar-nav > li.cta-nav-tab.active > a {
+  color: #FFF !important;
+}
+
+.navbar.nav-scroll .navbar-nav > li.cta-nav-tab.active::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.navbar.nav-scroll .navbar-nav > li.cta-nav-tab.active > a {
+  color: #FFF !important;
+}
+
+.drink-menu .navbar .navbar-nav > li.cta-nav-tab.active::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.drink-menu .navbar .navbar-nav > li.cta-nav-tab.active > a {
+  color: #FFF !important;
+}
+
+.drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab.active::after {
+  background-color: #E42424;
+  border-color: #E42424;
+}
+
+.drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab.active > a {
+  color: #FFF !important;
+}
+
+/* END cta tabs style */
+.navbar-regular.nav-v6 .navbar-nav > li > a:before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 2px;
+  right: 100%;
+  -webkit-transition-property: right;
+  transition-property: right;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-timing-function: ease-in-out;
+  transition-timing-function: ease-in-out;
+  bottom: -4px;
+  height: 1px;
+  background: #E42424;
+}
+
+.navbar-regular.nav-v6.nav-scroll .navbar-nav > li > a:before {
+  background: #E42424;
+}
+
+.drink-menu .navbar-regular.nav-v6 .navbar-nav > li > a:before {
+  background: #E42424;
+}
+
+.drink-menu .navbar-regular.nav-v6.nav-scroll .navbar-nav > li > a:before {
+  background: #E42424;
+}
+
+.navbar-regular.nav-v6 .navbar-nav > li > a:hover:before,
+.navbar-regular.nav-v6 .navbar-nav > li > a:focus:before,
+.navbar-regular.nav-v6 .navbar-nav > .active > a:before,
+.navbar-regular.nav-v6 .navbar-nav > .active > a:focus:before,
+.navbar-regular.nav-v6 .navbar-nav > .active > a:hover:before {
+  right: 2px;
+}
+
+li.drop-down-link .sub-menu {
+  padding: 8px;
+}
+
+li.drop-down-link .sub-menu a {
+  text-transform: uppercase;
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.section-header,
+.section-wrapper h2,
+.about-us-v8-content .text-wrapper h2,
+.about-us-v7-content .text-wrapper h2,
+.about-us-v6-content .text-wrapper h2,
+.specials-v3.home-specials .section-header,
+.events-wrapper .events .section-header,
+.specials h1,
+.events-container h1,
+.about-us-page .about-us-s1-content h2,
+.about-us-s4-wrapper h2,
+.custom-modal .newsletter-popup .section-header {
+  text-transform: uppercase;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 4em;
+}
+
+.about-us-v8-content .text-wrapper h3,
+.about-us-v8-content .text-wrapper .text-holder h2,
+.reviews-v2-wrapper h3,
+.tmt-section h3,
+.custom_html_2-section h3,
+.custom_html_1-section h3,
+.map-newsletter h2:not(.section-header) {
+  font-family: "Open Sans", sans-serif;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 1.5em;
+}
+
+.custom-temp-btn,
+.uk-overlay-panel a.custom-temp-btn,
+.on-cover-content .section-wrapper a.custom-temp-btn,
+.about-us-v6-wrapper .text-wrapper .text-content .custom-temp-btn,
+.about-us-v7-content .text-wrapper .text-content .custom-temp-btn,
+.about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn,
+.custom-about-us-v8-wrapper.about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn,
+.newsletter-section .sph-email-subscription .sph-submit-button,
+.map-newsletter .sph-email-subscription .sph-submit-button,
+.custom-modal .newsletter-popup .sph-email-subscription .sph-submit-button,
+.addtocalendar.atc-style-blue .atcb-link,
+.events-calendar .events-calendar-toolbar .custom-temp-btn,
+.specials-v3.home-specials div a.custom-temp-btn,
+.food-menu-nav .food-menu-nav-item,
+.food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item,
+.drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item,
+.locations-page .food-menu-nav .food-menu-nav-item,
+.locations-page .location-info-item .custom-temp-btn,
+.locations-v2-page .items-holder .custom-temp-btn,
+.about-us-page .custom-temp-btn,
+.about-us-page .about-us-v7-content .text-wrapper .text-content .custom-temp-btn,
+.about-us-page .about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn,
+.reservations-and-parties .custom-temp-btn,
+.party.reservations-page .custom-temp-btn,
+.party.party-images .custom-temp-btn,
+.party.catering .custom-temp-btn,
+.party.jobs-page .custom-temp-btn {
+  padding: 8px 40px;
+  text-transform: uppercase;
+  background-color: #fff;
+  background: #fff;
+  color: #000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #fff;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border-radius: 0;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  line-height: 1.4em;
+}
+
+.custom-temp-btn:hover,
+.custom-temp-btn:focus,
+.custom-temp-btn:active,
+.uk-overlay-panel a.custom-temp-btn:hover,
+.on-cover-content .section-wrapper a.custom-temp-btn:hover,
+.about-us-v6-wrapper .text-wrapper .text-content .custom-temp-btn:hover,
+.about-us-v7-content .text-wrapper .text-content .custom-temp-btn:hover,
+.about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn:hover,
+.custom-about-us-v8-wrapper.about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn:hover,
+.specials-v3.home-specials div a.custom-temp-btn:hover,
+.newsletter-section .sph-email-subscription .sph-submit-button:hover,
+.map-newsletter .sph-email-subscription .sph-submit-button:hover,
+.custom-modal .newsletter-popup .sph-email-subscription .sph-submit-button:hover,
+.addtocalendar.atc-style-blue .atcb-link:hover,
+.events-calendar .events-calendar-toolbar .custom-temp-btn:hover,
+.events-calendar .events-calendar-toolbar .custom-temp-btn:focus,
+.events-calendar .events-calendar-toolbar .custom-temp-btn.active,
+.tmt-section a.custom-temp-btn:hover,
+.food-menu-nav .food-menu-nav-item:hover,
+.food-menu-nav .food-menu-nav-item:focus,
+.food-menu-nav .food-menu-nav-item.active,
+.food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+.food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+.food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active,
+.drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+.drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+.drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active,
+.locations-page .food-menu-nav .food-menu-nav-item:hover,
+.locations-page .food-menu-nav .food-menu-nav-item:focus,
+.locations-page .food-menu-nav .food-menu-nav-item.active,
+.locations-page .location-info-item .custom-temp-btn:hover,
+.locations-page .location-info-item .custom-temp-btn:focus,
+.locations-v2-page .items-holder .custom-temp-btn:hover,
+.locations-v2-page .items-holder .custom-temp-btn:focus,
+.about-us-page .custom-temp-btn:hover,
+.about-us-page .about-us-v7-content .text-wrapper .text-content .custom-temp-btn:hover,
+.about-us-page .about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn:hover,
+.reservations-and-parties .custom-temp-btn:hover,
+.party.reservations-page .custom-temp-btn:hover,
+.party.party-images .custom-temp-btn:hover,
+.party.catering .custom-temp-btn:hover,
+.party.jobs-page .custom-temp-btn:hover {
+  text-decoration: none;
+  background-color: transparent;
+  background: transparent;
+  color: #fff;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #fff;
+  opacity: 1;
+}
+
+.custom-temp-btn.ctb-1, .events-calendar .events-calendar-toolbar .custom-temp-btn,
+.addtocalendar.atc-style-blue .atcb-link {
+  background-color: #fff;
+  background: #fff;
+  color: #000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #000;
+}
+
+.custom-temp-btn.ctb-2, .about-us-v8-wrapper .about-us-v8-item-1 a.custom-temp-btn, .about-us-v8-wrapper .about-us-v8-item-3 a.custom-temp-btn, .newsletter-section .sph-email-subscription .sph-submit-button,
+.custom-modal .newsletter-popup .sph-email-subscription .sph-submit-button {
+  background-color: #A22A2E;
+  background: #A22A2E;
+  color: #fff;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #A22A2E;
+}
+
+.custom-temp-btn.ctb-3, .food-menu-nav .food-menu-nav-item, .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item, .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item {
+  background-color: #000;
+  background: #000;
+  color: #fff;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #fff;
+}
+
+.about-us-v8-wrapper .about-us-v8-item-2 a.custom-temp-btn {
+  background-color: #fff;
+  background: #fff;
+  color: #000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #A22A2E;
+}
+
+.custom-temp-btn.ctb-1.active, .custom-temp-btn.ctb-1:hover, .custom-temp-btn.ctb-1:focus, .events-calendar .events-calendar-toolbar .custom-temp-btn:hover,
+.events-calendar .events-calendar-toolbar .custom-temp-btn:focus,
+.events-calendar .events-calendar-toolbar .custom-temp-btn:active,
+.events-calendar .events-calendar-toolbar .custom-temp-btn.active,
+.addtocalendar.atc-style-blue .atcb-link:hover {
+  background-color: #000;
+  background: #000;
+  color: #fff;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #000;
+}
+
+.custom-temp-btn.ctb-2.active, .custom-temp-btn.ctb-2:hover, .custom-temp-btn.ctb-2:focus, .about-us-v8-wrapper .about-us-v8-item-1 a.custom-temp-btn:hover, .about-us-v8-wrapper .about-us-v8-item-3 a.custom-temp-btn:hover, .newsletter-section .sph-email-subscription .sph-submit-button:hover,
+.custom-modal .newsletter-popup .sph-email-subscription .sph-submit-button:hover {
+  background-color: transparent;
+  background: transparent;
+  color: #000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #A22A2E;
+}
+
+.custom-temp-btn.ctb-3.active, .custom-temp-btn.ctb-3:hover, .custom-temp-btn.ctb-3:focus, .food-menu-nav .food-menu-nav-item:hover,
+.food-menu-nav .food-menu-nav-item:focus,
+.food-menu-nav .food-menu-nav-item.active, .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+.food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+.food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active, .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+.drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+.drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active {
+  background-color: #fff;
+  background: #fff;
+  color: #000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #fff;
+}
+
+.about-us-v8-wrapper .about-us-v8-item-2 a.custom-temp-btn:hover {
+  background-color: transparent;
+  background: transparent;
+  color: #000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #A22A2E;
+}
+
+/* Gallery hover initial */
+.gallery-hover {
+  position: relative;
+  overflow: hidden;
+  -webkit-transition: all 0.35s ease-in-out;
+  transition: all 0.35s ease-in-out;
+}
+.gallery-hover a,
+.gallery-hover .image-holder {
+  color: inherit;
+  position: relative;
+  overflow: hidden;
+}
+.gallery-hover a:hover,
+.gallery-hover .image-holder:hover {
+  text-decoration: none;
+}
+.gallery-hover img {
+  width: 100%;
+  height: 100%;
+}
+.gallery-hover .info {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row wrap;
+          flex-flow: row wrap;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -ms-flex-line-pack: center;
+      align-content: center;
+  text-align: center;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  background: rgba(0, 0, 0, 0.8);
+}
+.gallery-hover .info h3,
+.gallery-hover .info p {
+  display: none;
+}
+.gallery-hover .info h3 {
+  margin: 0 auto;
+  padding: 5px;
+  color: #fff;
+  font-size: 1.5em;
+}
+.gallery-hover .info p {
+  position: relative;
+  margin: 0 auto;
+  padding: 10px 15px;
+  line-height: 1.1em;
+  color: #fff;
+  font-size: 1.3em;
+}
+
+/* Gallery hover initial END */
+/*HOMEPAGE*/
+/* Line borders setup */
+.plain-line-border,
+.plain-line-border:before {
+  height: 10px;
+}
+
+.section-wrapper .top-line-border:before,
+.section-wrapper .bottom-line-border:before {
+  left: 0;
+  right: 0;
+}
+
+.section-wrapper.animation-element .top-line-border:before,
+.section-wrapper.animation-element .bottom-line-border:before,
+.animation-element .top-line-border:before,
+.animation-element .bottom-line-border:before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+.section-wrapper.animation-element.animate .top-line-border:before,
+.section-wrapper.animation-element.animate .bottom-line-border:before,
+.animation-element.animate .top-line-border:before,
+.animation-element.animate .bottom-line-border:before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+/* END Line borders setup */
+/* Slideshow and cover content */
+.uk-overlay-background {
+  background: rgba(0, 0, 0, 0.56);
+}
+
+.on-cover-content .section-wrapper .section-header,
+.uk-overlay-panel h2 {
+  margin-top: 70px;
+  text-transform: uppercase;
+  font-family: "Open Sans", sans-serif;
+  font-size: 4.2em;
+}
+
+.home-page .uk-slidenav-contrast,
+.home-page .uk-slidenav-contrast:focus {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.home-page .uk-slidenav-contrast:hover {
+  color: white;
+}
+
+.home-page .uk-slidenav-contrast.uk-slidenav:focus-visible {
+  outline-color: #fff;
+}
+
+.home-page .uk-dotnav-contrast > * > * {
+  background: transparent;
+  border: 1px solid #fff;
+  opacity: 1;
+}
+
+.home-page .uk-dotnav-contrast > .uk-active > *,
+.home-page .uk-dotnav-contrast > * > :focus,
+.home-page .uk-dotnav-contrast > * > :hover {
+  background: #fff;
+  border: 1px solid #fff;
+  opacity: 1;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+
+.home-page .uk-dotnav-contrast.uk-dotnav a:focus-visible {
+  outline-color: #fff;
+}
+
+.on-cover-content .section-wrapper .buttons-group-holder,
+.uk-overlay-panel .buttons-group-holder {
+  padding-top: 10px;
+}
+
+/* Slideshow and cover content end*/
+/*Banner section*/
+.banner-section {
+  padding: 30px 0;
+  background: #000;
+  color: #fff;
+}
+
+.banner-section .container {
+  text-align: center;
+}
+
+.home-page .banner-section h2 {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.banner-section .banner-pin {
+  color: #fff;
+  font-size: 1.1em;
+}
+
+.banner-section .banner-pin:hover,
+.banner-section .banner-pin:focus,
+.banner-section .banner-pin.active {
+  color: #fff;
+}
+
+/*Banner section end*/
+/*About us section*/
+.about-us-v8-wrapper:before {
+  background-position: left top;
+}
+
+.about-us-v8-content .text-wrapper h3,
+.about-us-v8-content .text-wrapper .text-holder h2 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/*About us section end*/
+/*Custom html 1 section*/
+.custom_html_1-section {
+  background-image: url("https://static.spotapps.co/website_images/ab_websites/75806_website_v1/html1.jpg");
+  background-position: center;
+  color: #000;
+  background-color: #fff;
+}
+
+.custom_html_1-section .container,
+.custom_html_1-section h2 {
+  text-align: center;
+}
+
+.custom_html_1-section h2 {
+  margin-top: 0;
+}
+
+.custom_html_1-section h3 {
+  margin: 25px auto;
+}
+
+.custom_html_1-section p {
+  text-align: center !important;
+}
+
+/*Custom html 1 section end*/
+/*Custom html 2 section*/
+.custom_html_2-section {
+  color: #fff;
+  background-color: #A22A2E;
+}
+
+.custom_html_2-section .container,
+.custom_html_2-section h2 {
+  text-align: center;
+}
+
+.custom_html_2-section h2 {
+  margin-top: 0;
+}
+
+.custom_html_2-section h3 {
+  margin: 25px auto;
+}
+
+.custom_html_2-section p {
+  text-align: center !important;
+}
+
+/*Custom html 2 section end*/
+/*TMT section*/
+.tmt-section h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.tmt-section h3 {
+  margin-top: 20px;
+  padding-bottom: 5px;
+}
+
+.tmt-section p {
+  font-size: 1.3em;
+  margin: 10px auto 15px auto;
+}
+
+.tmt-section a.custom-temp-btn {
+  margin: 10px 5px;
+}
+
+/*TMT section end*/
+/* Reservations TMT section */
+.reservations-tmt-section {
+  padding: 0;
+  background-color: #fff;
+  background-position: center;
+}
+
+.reservations-tmt-section .container {
+  padding: 50px 0;
+  width: 90%;
+}
+
+.reservations-tmt-section .section-header {
+  color: #000;
+}
+
+.reservations-tmt-section h3 {
+  color: #000;
+}
+
+.reservations-tmt-section p {
+  color: #000;
+}
+
+/* Reservations TMT section end */
+/* Order TMT section */
+.order-tmt-section {
+  padding: 0;
+  background-color: #fff;
+  background-position: center;
+}
+
+.order-tmt-section .container {
+  padding: 50px 0;
+  width: 90%;
+}
+
+.order-tmt-section .section-header {
+  color: #000;
+}
+
+.order-tmt-section h3 {
+  color: #000;
+}
+
+.order-tmt-section p {
+  color: #000;
+}
+
+/* Order TMT section end */
+/* Private Parties TMT section */
+.private-parties-tmt-section {
+  padding: 0;
+  background-color: #fff;
+  background-position: center;
+}
+
+.private-parties-tmt-section .container {
+  padding: 50px 0;
+  width: 90%;
+}
+
+.private-parties-tmt-section .section-header {
+  color: #000;
+}
+
+.private-parties-tmt-section h3 {
+  color: #000;
+}
+
+.private-parties-tmt-section p {
+  color: #000;
+}
+
+/* Private Parties TMT section end */
+/* Catering TMT section */
+.catering-tmt-section {
+  padding: 0;
+  background-color: #fff;
+  background-position: center;
+}
+
+.catering-tmt-section .container {
+  padding: 50px 0;
+  width: 90%;
+}
+
+.catering-tmt-section .section-header {
+  color: #000;
+}
+
+.catering-tmt-section h3 {
+  color: #000;
+}
+
+.catering-tmt-section p {
+  color: #000;
+}
+
+/* Catering TMT section end */
+/* Jobs TMT section */
+.jobs-tmt-section {
+  padding: 0;
+  background-color: #fff;
+  background-position: center;
+}
+
+.jobs-tmt-section .container {
+  padding: 50px 0;
+  width: 90%;
+}
+
+.jobs-tmt-section .section-header {
+  color: #000;
+}
+
+.jobs-tmt-section h3 {
+  color: #000;
+}
+
+.jobs-tmt-section p {
+  color: #000;
+}
+
+/* Jobs TMT section end */
+/*Gallery section V4*/
+.gallery-v4-wrapper {
+  background-color: #3a3a3a;
+}
+
+/*Gallery section V4 end*/
+.fancybox-skin {
+  border-radius: 0;
+}
+
+/*Events section*/
+#events_v3.events-v3-wrapper {
+  background-position: center;
+}
+
+.events-v3-wrapper .carousel-events-content {
+  padding: 0;
+}
+
+.events-v3-wrapper .item-text,
+.events-v3-wrapper .item-text h3,
+.events-v3-wrapper .item-text .event-main-text,
+.events-v3-wrapper .item-text p {
+  text-align: left !important;
+}
+
+.events-v3-wrapper .section-header {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 20px 0;
+  color: #000;
+}
+
+.events-v3-wrapper .item-text h3 {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.6em;
+  color: #000;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.events-v3-wrapper .item-text .event-main-text,
+.events-v3-wrapper .item-text p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+  color: #000;
+  font-weight: 400;
+}
+
+.events-v3-wrapper .item-text .event-main-text {
+  margin: 25px 0 20px;
+}
+
+.events-v3-wrapper .item-image img {
+  margin: 0 auto;
+}
+
+.events-v3-wrapper .owl-theme .owl-dots .owl-dot button {
+  background: transparent;
+  border: 1px solid #000;
+  opacity: 1;
+}
+
+.events-v3-wrapper .owl-theme .owl-dots .owl-dot button:focus-visible {
+  outline: 1px solid #000;
+  outline-offset: 2px;
+}
+
+.events-v3-wrapper .owl-theme .owl-dots .owl-dot.active button,
+.events-v3-wrapper .owl-theme .owl-dots .owl-dot:hover button {
+  background: #000;
+  border: 1px solid #000;
+  opacity: 1;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+
+.events-v3-wrapper .owl-theme .owl-nav button,
+.events-v3-wrapper .owl-theme .owl-nav button:focus {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.events-v3-wrapper .owl-theme .owl-nav button:hover {
+  color: black;
+}
+
+.events-v3-wrapper .owl-carousel .owl-nav button:focus-visible {
+  outline: 1px solid #000;
+  outline-offset: 2px;
+}
+
+.events-v3-wrapper .owl-theme .owl-dots {
+  margin: 0 auto;
+  padding: 0;
+}
+
+/*Events section end*/
+/*Reviews section*/
+.reviews-v2-wrapper {
+  background-color: #A22A2E;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.reviews-v2-wrapper h2 {
+  position: relative;
+  margin-top: 20px;
+  margin-bottom: 0;
+  color: #fff;
+  z-index: 1;
+}
+
+.reviews-v2-wrapper h3 {
+  margin-top: 5px;
+  color: #fff;
+}
+
+.reviews-v2-wrapper h4 {
+  font-family: "Open Sans", sans-serif;
+  text-transform: capitalize;
+  margin: 20px auto 15px;
+  color: #fff;
+}
+
+.reviews-v2-wrapper h4 .fa.fa-star {
+  color: #D6CCBD;
+  font-size: 0.8em;
+}
+
+.reviews-v2-wrapper .review-quote {
+  color: #D6CCBD;
+  opacity: 1;
+}
+
+.reviews-v2-wrapper .review-text {
+  padding-top: 0;
+}
+
+.reviews-v2-wrapper .review-text p {
+  line-height: 1.5em;
+}
+
+.owl-theme .owl-dots .owl-dot button {
+  background: transparent;
+  border: 1px solid #fff;
+  opacity: 1;
+}
+
+.owl-theme .owl-dots .owl-dot.active button,
+.owl-theme .owl-dots .owl-dot:hover button {
+  background: #fff;
+  border: 1px solid #fff;
+  opacity: 1;
+}
+
+.reviews-v2-wrapper .owl-theme .owl-dots .owl-dot button:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 2px;
+}
+
+.reviews-v2-wrapper .owl-carousel .owl-nav button,
+.reviews-v2-wrapper .owl-carousel .owl-nav button:focus {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.reviews-v2-wrapper .owl-carousel .owl-nav button:hover {
+  color: white;
+}
+
+.reviews-v2-wrapper .owl-carousel .owl-nav button:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 2px;
+}
+
+/*Reviews section end*/
+/* Newsletter common option for newsletter sections and popup */
+.sph-email-subscription .sph-email-form input::-webkit-input-placeholder {
+  -webkit-transition: linear 0.3s;
+  transition: linear 0.3s;
+  -webkit-transform-origin: 0 50%;
+          transform-origin: 0 50%;
+}
+.sph-email-subscription .sph-email-form input:focus::-webkit-input-placeholder {
+  -webkit-transform: scale(0);
+          transform: scale(0);
+  opacity: 0;
+}
+
+/*Newsletter section*/
+.map-newsletter {
+  border-right: none;
+}
+
+.map-newsletter .text-wrapper:before {
+  background-color: #fff;
+}
+
+.map-newsletter .text-wrapper:before {
+  background-position: top left;
+}
+
+.map-newsletter .section-header {
+  padding-bottom: 15px;
+  color: #000;
+}
+
+.map-newsletter h2:not(.section-header),
+.map-newsletter .sph-email-subscription p {
+  color: #000;
+}
+
+.map-newsletter .sph-email-subscription h2,
+.map-newsletter .sph-email-subscription p {
+  margin-bottom: 20px;
+  font-family: "Open Sans", sans-serif;
+  text-transform: none;
+  color: #000;
+  font-size: 1.3em;
+  font-weight: 400;
+}
+
+.map-newsletter .sph-email-subscription .sph-email-input {
+  padding: 8px 40px;
+  padding-left: 5px;
+  padding-right: 5px;
+  background-color: transparent;
+  color: #000;
+  border-bottom: 2px solid #000;
+  border-width: 2px;
+}
+
+.map-newsletter .sph-email-subscription input::-webkit-input-placeholder {
+  color: #000;
+}
+
+.map-newsletter .sph-email-subscription input:-moz-placeholder { /* Firefox 18- */
+  color: #000;
+}
+
+.map-newsletter .sph-email-subscription input::-moz-placeholder { /* Firefox 19+ */
+  color: #000;
+}
+
+.map-newsletter .sph-email-subscription input:-ms-input-placeholder {
+  color: #000;
+}
+
+.map-newsletter .bar {
+  top: -9px;
+}
+
+.map-newsletter .bar:before,
+.map-newsletter .bar:after {
+  background: #a8a8a8;
+}
+
+.googlemap-v3-wrapper .triangle {
+  display: none;
+}
+
+.sph-response-message {
+  color: #000;
+}
+
+.googlemap-v3-wrapper input:-webkit-autofill,
+.googlemap-v3-wrapper input:-webkit-autofill:hover,
+.googlemap-v3-wrapper input:-webkit-autofill:focus,
+.googlemap-v3-wrapper input:-webkit-autofill:active {
+  -webkit-text-fill-color: #000;
+  color: #000 !important;
+}
+
+.map-newsletter .sph-email-subscription label {
+  color: #000;
+}
+
+/*Newsletter section end*/
+/*Newsletter popup section*/
+.custom-modal .modal-content {
+  background-color: #fff;
+}
+
+.custom-modal .modal-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.custom-modal .newsletter-popup .section-header {
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription h2,
+.custom-modal .newsletter-popup .sph-email-subscription label h2,
+.custom-modal .newsletter-popup .sph-email-subscription p,
+.custom-modal .newsletter-popup .sph-email-subscription label p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription h2,
+.custom-modal .newsletter-popup .sph-email-subscription p {
+  font-weight: 400;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input {
+  color: #000;
+  border: 1px solid #000;
+  background-color: transparent;
+  padding: 9px 5px;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input::-webkit-input-placeholder {
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input:-moz-placeholder { /* Firefox 18- */
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input::-moz-placeholder { /* Firefox 19+ */
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input:-ms-input-placeholder {
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription input:-webkit-autofill,
+.custom-modal .newsletter-popup .sph-email-subscription input:-webkit-autofill:hover,
+.custom-modal .newsletter-popup .sph-email-subscription input:-webkit-autofill:focus,
+.custom-modal .newsletter-popup .sph-email-subscription input:-webkit-autofill:active {
+  -webkit-text-fill-color: #000;
+  color: #000 !important;
+}
+
+.custom-modal .newsletter-popup .bar:before,
+.custom-modal .newsletter-popup .bar:after {
+  background: #a8a8a8;
+}
+
+.map-newsletter .sph-email-subscription label,
+.custom-modal .newsletter-popup .sph-email-subscription label {
+  font-family: "Open Sans", sans-serif !important;
+  color: #000;
+  text-transform: none;
+  font-weight: 400 !important;
+}
+
+/*Newsletter section*/
+.newsletter-section {
+  border-right: none;
+}
+
+.newsletter-section .newsletter-content-holder:before {
+  background-position: center;
+}
+
+.newsletter-section .section-header {
+  color: #000;
+}
+
+.newsletter-section .sph-email-subscription h2,
+.newsletter-section .sph-email-subscription p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+  color: #000;
+  text-transform: none;
+  font-weight: 400;
+}
+
+.newsletter-section .sph-email-subscription .sph-email-input {
+  padding: 9px 5px;
+  color: #000;
+  background-color: transparent;
+  border-width: 2px;
+}
+
+.newsletter-section .sph-email-subscription input::-webkit-input-placeholder {
+  color: #000;
+}
+
+.newsletter-section .sph-email-subscription input:-moz-placeholder { /* Firefox 18- */
+  color: #000;
+}
+
+.newsletter-section .sph-email-subscription input::-moz-placeholder { /* Firefox 19+ */
+  color: #000;
+}
+
+.newsletter-section .sph-email-subscription input:-ms-input-placeholder {
+  color: #000;
+}
+
+.newsletter-section .sph-email-subscription input:-webkit-autofill,
+.newsletter-section .sph-email-subscription input:-webkit-autofill:hover,
+.newsletter-section .sph-email-subscription input:-webkit-autofill:focus,
+.newsletter-section .sph-email-subscription input:-webkit-autofill:active {
+  -webkit-text-fill-color: #000;
+  color: #000 !important;
+}
+
+.newsletter-section .bar:before,
+.newsletter-section .bar:after {
+  background: #000;
+}
+
+.googlemap-v2 .triangle,
+.googlemap-v3-wrapper .triangle {
+  display: none;
+}
+
+.sph-response-message {
+  color: #000;
+}
+
+.newsletter-section .sph-email-subscription label {
+  color: #000;
+}
+
+/*Newsletter section end*/
+/*Newsletter popup section*/
+.custom-modal .modal-content {
+  background-color: #fff;
+}
+
+.custom-modal .modal-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.custom-modal .newsletter-popup .section-header {
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription h2,
+.custom-modal .newsletter-popup .sph-email-subscription p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input {
+  color: #000;
+  background-color: transparent;
+  border: 1px solid #000;
+  padding: 9px 5px;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input::-webkit-input-placeholder {
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input:-moz-placeholder { /* Firefox 18- */
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input::-moz-placeholder { /* Firefox 19+ */
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .sph-email-subscription .sph-email-input:-ms-input-placeholder {
+  color: #000;
+}
+
+.custom-modal .newsletter-popup .bar:before,
+.custom-modal .newsletter-popup .bar:after {
+  background: #000;
+}
+
+.newsletter-section .sph-email-subscription label,
+.custom-modal .newsletter-popup .sph-email-subscription label,
+.custom-modal .newsletter-popup .sph-email-subscription label h2,
+.custom-modal .newsletter-popup .sph-email-subscription label p {
+  font-family: "Open Sans", sans-serif !important;
+  color: #000;
+  text-transform: none;
+  font-weight: 400 !important;
+}
+
+.custom-modal .close {
+  color: #000;
+  opacity: 1;
+}
+
+.custom-modal .close:hover {
+  color: #A22A2E;
+  opacity: 1;
+}
+
+/*Newsletter popup section end*/
+/*Newsletter response message*/
+.sph-response-message {
+  font-size: 1.4em;
+}
+
+/*Openstreetmap section*/
+.maps-wrapper .custom-temp-btn.reset-zoom-btn,
+.maps-wrapper.about-us-s3-wrapper .reset-zoom-btn {
+  right: 7px;
+}
+
+/*Openstreetmap section end*/
+/*Contact section*/
+.contact-v3 {
+  background-color: #725A5A;
+  color: #fff;
+  text-align: left;
+}
+
+.contact-v3::before {
+  background: none;
+}
+
+.contact-v3 .contact-us p {
+  margin: 0;
+}
+
+.contact-v3 .days {
+  padding: 0;
+  text-transform: capitalize;
+}
+
+.contact-v3 .from-to {
+  text-transform: uppercase;
+}
+
+.contact-v3 a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.contact-v3 a:focus {
+  color: #fff;
+}
+
+/*Contact section end*/
+/*Contact v4 section*/
+/*Contact v4 section end*/
+.footer-v2-wrapper p {
+  font-size: 1.3em;
+}
+
+/*HOMEPAGE END*/
+/*ABOUT US PAGE*/
+.about-page-content {
+  min-height: 100vh;
+}
+
+#about_s4_section {
+  display: none;
+}
+
+.about-page-content .about-us-v7-wrapper .about-us-v7-content:first-of-type {
+  background-position: center;
+}
+
+.about-page-content .about-us-v7-content .text-wrapper:before {
+  background-position: center;
+}
+
+.about-page-content .about-us-v7-content .text-wrapper .text-content {
+  padding: 40px 6%;
+}
+
+.about-page-content .about-us-v7-content .text-wrapper .text-content,
+.about-page-content .about-us-v7-content .text-wrapper .text-content * {
+  text-align: left !important;
+}
+
+/*ABOUT US PAGE END*/
+/*FOOD AND DRINKS PAGE*/
+.food-menu-page:before {
+  z-index: 0;
+}
+
+.food-menu-page {
+  background: #000;
+}
+
+.food-menu-page .food-menu-v2-wrapper,
+.drink-menu-page .drink-menu-v2-wrapper {
+  padding-top: 85px;
+}
+
+.food-menu-v2-wrapper .section-header,
+.drink-menu-v2-wrapper .section-header {
+  color: #fff;
+}
+
+.food-menu-nav .food-menu-nav-item {
+  padding: 8px 40px;
+}
+
+.food-menu-grid-item-content {
+  border-radius: 0;
+}
+
+.drink-menu .food-menu-page h2,
+.drink-menu .drink-menu-page h2,
+.food-menu-grid h2.menu-section-name {
+  font-family: "Open Sans", sans-serif;
+  text-transform: uppercase;
+  font-size: 2em;
+  color: #A22A2E;
+}
+
+.food-menu-grid h3,
+.food-menu-grid .food-item-title,
+.food-menu-grid .food-price {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+  font-weight: 600;
+}
+
+.food-menu-grid p,
+.food-menu-grid .food-item-description {
+  font-size: 1.2em;
+}
+
+.food-menu-grid-item-content .food-menu-content {
+  border-left: 1px solid #000;
+}
+
+.food-menu-grid p,
+.food-menu-grid .menu-description p {
+  color: #000;
+}
+
+.food-menu-grid .food-menu-description p {
+  color: #000;
+}
+
+.food-menu-grid .food-item-description {
+  color: #000;
+}
+
+.food-menu-grid .food-item-description p {
+  font-size: inherit;
+  color: inherit;
+}
+
+.food-menu-grid .food-item-title,
+.food-menu-grid .food-price {
+  color: #000;
+}
+
+.food-menu-grid .food-price {
+  color: #000;
+}
+
+.food-menu-page .food-menu-grid-item-content {
+  background: #D6CCBD;
+  border: 3px solid #A22A2E;
+  border-radius: 0;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+}
+
+.food-menu-page .food-menu-grid .food-item-holder {
+  border-bottom: 1px solid #000;
+}
+
+/* Drinks only set*/
+.drink-menu-page:before {
+  z-index: 0;
+}
+
+.drink-menu-page {
+  background: #000;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid-item-content .food-menu-content {
+  border-left: 1px solid #000;
+}
+
+.drink-menu-v2-wrapper .section-header {
+  color: #fff;
+}
+
+.drink-menu-v2-wrapper h2,
+.drink-menu .drink-menu-page h2,
+.drink-menu-v2-wrapper h2.menu-section-name,
+.drink-menu .drink-menu-page h2.menu-section-name {
+  color: #A22A2E;
+  text-transform: uppercase;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid .food-item-description p {
+  font-size: inherit;
+  color: inherit;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid p,
+.drink-menu-grid .menu-description p {
+  color: #000;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid .food-menu-description p {
+  color: #000;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid .food-item-description {
+  color: #000;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid .food-item-title,
+.drink-menu-v2-wrapper .food-menu-grid .food-price {
+  color: #000;
+}
+
+.drink-menu-v2-wrapper .food-menu-grid .food-price {
+  color: #000;
+}
+
+.food-menu-page .drink-menu-v2-wrapper .food-menu-grid-item-content {
+  background: #D6CCBD;
+  border: 3px solid #A22A2E;
+  border-radius: 0;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+}
+
+.food-menu-page .drink-menu-v2-wrapper .food-menu-grid .food-item-holder {
+  border-bottom: 1px solid #000;
+}
+
+.food-menu-v2-wrapper .empty-content-message h2,
+.food-menu-v2-wrapper .empty-content-message p strong {
+  color: #fff;
+}
+
+.drink-menu-v2-wrapper .empty-content-message h2,
+.drink-menu-v2-wrapper .empty-content-message p strong {
+  color: #fff;
+}
+
+/*FOOD AND DRINKS PAGE END*/
+/*SPECIALS PAGE*/
+.onespecial {
+  font-size: 1.2em;
+}
+
+.specials h1 {
+  color: #fff;
+}
+
+.specials h2 {
+  color: #fff;
+}
+
+/*SPECIALS PAGE END*/
+/*EVENTS PAGE*/
+.event-content {
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+
+.events-container h1 {
+  color: #fff;
+}
+
+.events-container h2 {
+  font-weight: 400;
+  color: #fff;
+}
+
+.events-container .event-main-text,
+.events-container .event-info-text p,
+.events-container .event-time {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.2em;
+}
+
+.atc-style-blue .atcb-list {
+  width: 100%;
+}
+
+.events-calendar .calendar-slider-nav .events-slider-month-year {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.7em;
+}
+
+.events-calendar .events-calendar-toolbar {
+  border-radius: 0;
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.events-calendar .event-calendar-card,
+.events-calendar .event-calendar-modal-dialog {
+  border-radius: 5px;
+  background-color: #725A5A;
+  border-color: #fff;
+}
+
+.events-calendar .event-calendar-card p,
+.events-calendar .event-calendar-modal p,
+.events-calendar .event-calendar-card .event-read-more,
+.events-calendar .event-calendar-modal-close {
+  color: #fff;
+}
+
+.events-calendar .event-calendar-modal-close:focus-visible {
+  outline-color: #fff;
+}
+
+.events-calendar .event-calendar-card:focus-visible {
+  outline-color: #fff;
+}
+
+.events-calendar select.events-calendar-toolbar-item-select {
+  -webkit-transition: color 0.4s ease-in-out;
+  transition: color 0.4s ease-in-out;
+  background-image: linear-gradient(45deg, transparent 50%, #000 50%), linear-gradient(135deg, #000 50%, transparent 50%) !important;
+}
+
+.events-calendar .events-calendar-toolbar select.events-calendar-toolbar-item-select:hover,
+.events-calendar .events-calendar-toolbar select.events-calendar-toolbar-item-select:focus {
+  background-image: linear-gradient(45deg, transparent 50%, #fff 50%), linear-gradient(135deg, #fff 50%, transparent 50%) !important;
+}
+
+.events-calendar .events-pinboard-view .event-calendar-card::before {
+  background: -webkit-gradient(linear, left bottom, left top, from(transparent), color-stop(75%, transparent), to(rgba(255, 255, 255, 0.5)));
+  background: linear-gradient(0deg, transparent, transparent 75%, rgba(255, 255, 255, 0.5));
+}
+
+/*EVENTS PAGE END*/
+/*GIFT CARDS PAGE*/
+.gift-cards-page h1 {
+  margin-top: 35px;
+}
+
+/*GIFT CARDS PAGE END*/
+/* TMT PAGES */
+/* TMT PAGES END */
+.drink-menu .pagecontent {
+  padding-top: 150px;
+}
+
+.empty-content-message h2,
+.empty-content-message p,
+.food-menu-page .empty-content-message h2,
+.food-menu-page .empty-content-message p {
+  text-transform: none;
+  text-align: center;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.3em;
+}
+
+/* Gallery hover effect 1 */
+/* Gallery hover animation_1: image zoom no info panel */
+.gallery-hover.animation_1 .img {
+  -webkit-transform: scale(1);
+  transform: scale(1);
+  -webkit-transition: all 0.35s ease-in-out;
+  transition: all 0.35s ease-in-out;
+}
+.gallery-hover.animation_1 a:hover .img,
+.gallery-hover.animation_1 .image-holder:hover .img {
+  -webkit-transform: scale(1.2);
+  transform: scale(1.2);
+}
+
+/* Gallery hover effects 4, 5, 6 */
+.gallery-hover.animation_4 .img,
+.gallery-hover.animation_5 .img,
+.gallery-hover.animation_6 .img {
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+.gallery-hover.animation_4 .info,
+.gallery-hover.animation_5 .info,
+.gallery-hover.animation_6 .info {
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+.gallery-hover.animation_4 .info h3, .gallery-hover.animation_4 .info p,
+.gallery-hover.animation_5 .info h3,
+.gallery-hover.animation_5 .info p,
+.gallery-hover.animation_6 .info h3,
+.gallery-hover.animation_6 .info p {
+  display: block;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+.gallery-hover.animation_4 a:hover .img,
+.gallery-hover.animation_4 .image-holder:hover .img,
+.gallery-hover.animation_5 a:hover .img,
+.gallery-hover.animation_5 .image-holder:hover .img,
+.gallery-hover.animation_6 a:hover .img,
+.gallery-hover.animation_6 .image-holder:hover .img {
+  -webkit-transform: scale(1.2);
+  transform: scale(1.2);
+}
+.gallery-hover.animation_4 a:hover .info,
+.gallery-hover.animation_4 .image-holder:hover .info,
+.gallery-hover.animation_5 a:hover .info,
+.gallery-hover.animation_5 .image-holder:hover .info,
+.gallery-hover.animation_6 a:hover .info,
+.gallery-hover.animation_6 .image-holder:hover .info {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Gallery hover animation_4: image zoom and info panel overlay fade in, text slide bottom to top */
+.gallery-hover.animation_4 .info h3 {
+  -webkit-transform: translateY(100%);
+  transform: translateY(100%);
+}
+.gallery-hover.animation_4 .info p {
+  -webkit-transform: translateY(100%);
+  transform: translateY(100%);
+}
+.gallery-hover.animation_4 a:hover .info h3,
+.gallery-hover.animation_4 a:hover .info p,
+.gallery-hover.animation_4 .image-holder:hover .info h3,
+.gallery-hover.animation_4 .image-holder:hover .info p {
+  -webkit-transform: translateY(0);
+  transform: translateY(0);
+}
+
+/* Gallery hover animation_5: image zoom and info panel overlay fade in, text slide top to bottom */
+.gallery-hover.animation_5 .info h3 {
+  -webkit-transform: translateY(-100%);
+  transform: translateY(-100%);
+}
+.gallery-hover.animation_5 .info p {
+  -webkit-transform: translateY(-100%);
+  transform: translateY(-100%);
+}
+.gallery-hover.animation_5 a:hover .info h3,
+.gallery-hover.animation_5 a:hover .info p,
+.gallery-hover.animation_5 .image-holder:hover .info h3,
+.gallery-hover.animation_5 .image-holder:hover .info p {
+  -webkit-transform: translateY(0);
+  transform: translateY(0);
+}
+
+/* Gallery hover animation_6: image zoom and info panel overlay fade in, text slide from left */
+.gallery-hover.animation_6 .info h3 {
+  -webkit-transform: translateX(-100%);
+  transform: translateX(-100%);
+}
+.gallery-hover.animation_6 .info p {
+  -webkit-transform: translateX(-100%);
+  transform: translateX(-100%);
+}
+.gallery-hover.animation_6 a:hover .info h3,
+.gallery-hover.animation_6 a:hover .info p,
+.gallery-hover.animation_6 .image-holder:hover .info h3,
+.gallery-hover.animation_6 .image-holder:hover .info p {
+  -webkit-transform: translateX(0);
+  transform: translateX(0);
+}
+
+@media (max-width: 1400px) {
+  .navbar-regular.nav-v8 .navbar-nav > li > a {
+    font-size: 0.95em;
+    padding: 0 6px;
+  }
+  .nav-v8 .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 170px;
+        flex-basis: 170px;
+  }
+  .nav-v8.nav-scroll .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 134px;
+        flex-basis: 134px;
+  }
+  .section-header,
+  .section-wrapper h2,
+  .about-us-v8-content .text-wrapper h2,
+  .about-us-v7-content .text-wrapper h2,
+  .about-us-v6-content .text-wrapper h2,
+  .specials-v3.home-specials .section-header,
+  .events-wrapper .events .section-header,
+  .specials h1,
+  .events-container h1,
+  .about-us-page .about-us-s1-content h2,
+  .about-us-s4-wrapper h2,
+  .custom-modal .newsletter-popup .section-header {
+    font-size: 3.6em;
+  }
+  .about-us-v8-content .text-wrapper h3,
+  .about-us-v8-content .text-wrapper .text-holder h2,
+  .custom_html_1-section h3,
+  .custom_html_2-section h3,
+  .tmt-section h3,
+  .reviews-v2-wrapper h3,
+  .map-newsletter h2:not(.section-header) {
+    font-size: 1.4em;
+  }
+  .on-cover-content .section-wrapper .section-header,
+  .uk-overlay-panel h2 {
+    font-size: 3.8em;
+  }
+  .about-us-page .about-us-s1-content img {
+    max-width: 200px;
+  }
+  .specials h2 {
+    font-size: 1.3em;
+  }
+  .empty-content-message h2,
+  .empty-content-message p,
+  .food-menu-page .empty-content-message h2,
+  .food-menu-page .empty-content-message p {
+    font-size: 1.3em;
+  }
+}
+@media (max-width: 1200px) {
+  .navbar-regular.nav-v8 .navbar-nav > li > a {
+    font-size: 0.75em;
+    padding: 0 4px;
+  }
+  .nav-v8 .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 160px;
+        flex-basis: 160px;
+  }
+  .nav-v8.nav-scroll .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 124px;
+        flex-basis: 124px;
+  }
+  .section-header,
+  .section-wrapper h2,
+  .about-us-v8-content .text-wrapper h2,
+  .about-us-v7-content .text-wrapper h2,
+  .about-us-v6-content .text-wrapper h2,
+  .specials-v3.home-specials .section-header,
+  .events-wrapper .events .section-header,
+  .specials h1,
+  .events-container h1,
+  .about-us-page .about-us-s1-content h2,
+  .about-us-s4-wrapper h2,
+  .custom-modal .newsletter-popup .section-header {
+    font-size: 3.2em;
+  }
+  .about-us-v8-content .text-wrapper h3,
+  .about-us-v8-content .text-wrapper .text-holder h2,
+  .custom_html_1-section h3,
+  .custom_html_2-section h3,
+  .tmt-section h3,
+  .reviews-v2-wrapper h3,
+  .map-newsletter h2:not(.section-header) {
+    font-size: 1.3em;
+  }
+  p {
+    font-size: 1.2em;
+  }
+  .on-cover-content .section-wrapper .section-header,
+  .uk-overlay-panel h2 {
+    font-size: 3.4em;
+  }
+  .home-page .banner-section h2 {
+    font-size: 1.2em;
+  }
+  .tmt-section p {
+    font-size: 1.2em;
+  }
+  .events-v3-wrapper .item-text h3 {
+    font-size: 1.5em;
+  }
+  .events-v3-wrapper .item-text .event-main-text,
+  .events-v3-wrapper .item-text p {
+    font-size: 1.2em;
+  }
+  .googlemap-v3-wrapper .map-item,
+  #map-v3-container {
+    min-height: 460px;
+  }
+  .map-newsletter .sph-email-subscription h2,
+  .map-newsletter .sph-email-subscription p,
+  .newsletter-section .sph-email-subscription h2,
+  .newsletter-section .sph-email-subscription p,
+  .custom-modal .newsletter-popup .sph-email-subscription h2,
+  .custom-modal .newsletter-popup .sph-email-subscription label h2,
+  .custom-modal .newsletter-popup .sph-email-subscription p,
+  .custom-modal .newsletter-popup .sph-email-subscription label p {
+    font-size: 1.2em;
+  }
+  .gallery-carousel-menu-wrapper .info p {
+    font-size: 1.2em;
+  }
+  .gallery-carousel-menu-wrapper .info p.menu-item-title {
+    font-size: 1.2em;
+  }
+  .contact-v3 .contact-location,
+  .contact-v3 .hours,
+  .contact-v3 .find-us {
+    font-size: 1.1em;
+  }
+  .footer-v2-wrapper a {
+    font-size: 1.1em;
+  }
+  .about-us-page .about-us-s1-content img {
+    max-width: 150px;
+  }
+  .drink-menu .food-menu-page h2,
+  .drink-menu .drink-menu-page h2 {
+    font-size: 1.8em;
+  }
+  .food-menu-grid h3,
+  .food-menu-grid .food-item-title,
+  .food-menu-grid .food-price {
+    font-size: 1.2em;
+  }
+  .food-menu-grid p,
+  .food-menu-grid .food-item-description {
+    font-size: 1.1em;
+  }
+  .onespecial {
+    font-size: 1.1em;
+  }
+  .empty-content-message h2,
+  .empty-content-message p,
+  .food-menu-page .empty-content-message h2,
+  .food-menu-page .empty-content-message p {
+    font-size: 1.2em;
+  }
+}
+@media (max-width: 1024px) {
+  video#coverVideo {
+    margin-top: 70px;
+  }
+  #aboutus_v8:before,
+  #aboutus_v8_custom:before {
+    background-attachment: scroll;
+  }
+  .reservations-tmt-section .container {
+    padding: 40px 0;
+    width: 90%;
+  }
+  .order-tmt-section .container {
+    padding: 40px 0;
+    width: 90%;
+  }
+  .private-parties-tmt-section .container {
+    padding: 40px 0;
+    width: 90%;
+  }
+  .catering-tmt-section .container {
+    padding: 40px 0;
+    width: 90%;
+  }
+  .jobs-tmt-section .container {
+    padding: 40px 0;
+    width: 90%;
+  }
+}
+@media (max-width: 1023px) {
+  .navbar-regular.nav-v8 .navbar-nav > li > a {
+    font-size: 0.65em;
+  }
+  .nav-v8 .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 150px;
+        flex-basis: 150px;
+  }
+  .nav-v8.nav-scroll .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 119px;
+        flex-basis: 119px;
+  }
+  li.drop-down-link .sub-menu {
+    padding: 5px;
+  }
+  li.drop-down-link .sub-menu a {
+    font-size: 0.8em;
+  }
+  .section-header,
+  .section-wrapper h2,
+  .about-us-v8-content .text-wrapper h2,
+  .about-us-v7-content .text-wrapper h2,
+  .about-us-v6-content .text-wrapper h2,
+  .specials-v3.home-specials .section-header,
+  .events-wrapper .events .section-header,
+  .specials h1,
+  .events-container h1,
+  .about-us-page .about-us-s1-content h2,
+  .about-us-s4-wrapper h2,
+  .custom-modal .newsletter-popup .section-header {
+    font-size: 2.8em;
+  }
+  .custom-temp-btn,
+  .uk-overlay-panel a.custom-temp-btn,
+  .on-cover-content .section-wrapper a.custom-temp-btn,
+  .about-us-v6-wrapper .text-wrapper .text-content .custom-temp-btn,
+  .about-us-v7-content .text-wrapper .text-content .custom-temp-btn,
+  .about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn,
+  .custom-about-us-v8-wrapper.about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn,
+  .map-newsletter .sph-email-subscription .sph-submit-button,
+  .custom-modal .newsletter-popup .sph-email-subscription .sph-submit-button,
+  .addtocalendar.atc-style-blue .atcb-link,
+  .specials-v3.home-specials div a.custom-temp-btn,
+  .food-menu-nav .food-menu-nav-item,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item {
+    font-size: 16px;
+  }
+  .on-cover-content .section-wrapper .section-header,
+  .uk-overlay-panel h2 {
+    font-size: 3em;
+  }
+  .about-us-v8-wrapper:before {
+    background-position: center center;
+  }
+  .reservations-tmt-section {
+    background-position: center;
+  }
+  .order-tmt-section {
+    background-position: center;
+  }
+  .private-parties-tmt-section {
+    background-position: center;
+  }
+  .catering-tmt-section {
+    background-position: center;
+  }
+  .jobs-tmt-section {
+    background-position: center;
+  }
+  #events_v3.events-v3-wrapper {
+    background-position: center;
+  }
+  .custom_html_1-section {
+    background-position: center;
+  }
+  .reviews-v2-wrapper {
+    background-position: center;
+  }
+  .reviews-v2-wrapper h4 {
+    font-size: 1.1em;
+  }
+  .reviews-v2-wrapper .review-text p {
+    font-size: 1.1em;
+  }
+  .map-newsletter .text-wrapper:before {
+    background-position: center center;
+  }
+  .newsletter-section .newsletter-content-holder:before {
+    background-position: center center;
+  }
+  .about-us-page .about-us-s1-content img {
+    max-width: 100px;
+  }
+  .about-page-content .about-us-v7-wrapper .about-us-v7-content:first-of-type {
+    background-position: center;
+  }
+  .about-page-content .about-us-v7-content .text-wrapper:before {
+    background-position: center;
+  }
+  .about-page-content .about-us-v7-content .text-wrapper .text-content,
+  .about-page-content .about-us-v7-content .text-wrapper .text-content * {
+    text-align: center !important;
+  }
+  .about-us-page .custom-temp-btn,
+  .about-us-page .about-us-v7-content .text-wrapper .text-content .custom-temp-btn,
+  .about-us-page .about-us-v8-wrapper .about-us-v8-item a.custom-temp-btn {
+    font-size: 16px;
+  }
+  .onespecial {
+    font-size: 1em;
+  }
+  .specials h2 {
+    font-size: 1.2em;
+  }
+  .empty-content-message h2,
+  .empty-content-message p,
+  .food-menu-page .empty-content-message h2,
+  .food-menu-page .empty-content-message p {
+    font-size: 1.2em;
+  }
+}
+@media (max-width: 991px) {
+  .navbar.nav-v8 .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .social-icons-holder .contact-icon {
+    width: 28px;
+  }
+  .navbar.nav-v8 .navbar-tabs .socialnav {
+    display: none;
+  }
+  .navbar.nav-v8 .navbar-tabs .navbar-content {
+    width: 97% !important;
+  }
+  .nav-v8 .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: 140px;
+        flex-basis: 140px;
+  }
+  .nav-v8.nav-scroll .desktop-navigation .logo-holder {
+    -ms-flex-preferred-size: calc(144px - 25px5 px);
+        flex-basis: calc(144px - 25px5 px);
+  }
+  .map-newsletter .bar {
+    top: 0;
+  }
+  .about-us-page .about-us-s1-content {
+    text-align: center !important;
+  }
+}
+@media (max-width: 767px) {
+  .navbar.nav-v6 .navbar-nav > li,
+  li.drop-down-link .sub-menu,
+  .mobile-full-height.navbar .navbar-nav > li,
+  .mobile-full-height li.drop-down-link .sub-menu {
+    text-align: center;
+  }
+  .navbar.nav-v8 .header-logo {
+    max-width: 90px;
+    left: 5px;
+  }
+  .navbar.nav-v8 .header-logo img {
+    max-height: -webkit-fill-available;
+  }
+  li.drop-down-link .sub-menu {
+    margin-top: 0;
+  }
+  .navbar-regular.nav-v8 .navbar-nav > li > a,
+  .nav-v8 li.drop-down-link div.drop-down {
+    font-size: 1.4em;
+    padding: 13px 15px;
+  }
+  .navbar-regular.nav-v8 .navbar-nav > li:not(.cta-nav-tab) > a:hover,
+  .navbar-regular.nav-v8 .navbar-nav > .active:not(.cta-nav-tab) > a,
+  .navbar-regular.nav-v8 .navbar-nav > .active:not(.cta-nav-tab) > a:focus,
+  .navbar-regular.nav-v8 .navbar-nav > .active:not(.cta-nav-tab) > a:hover {
+    color: #fff !important;
+  }
+  .navbar-regular.nav-v8 li.drop-down-link.active .drop-down .fa.fa-angle-up {
+    color: #fff !important;
+  }
+  .navbar.nav-v8 .navbar-tabs .socialnav {
+    display: inline-block;
+  }
+  li.drop-down-link .sub-menu {
+    padding: 0 15px 5px 15px;
+  }
+  li.drop-down-link .sub-menu a {
+    font-size: 1.4em;
+    padding: 13px 15px;
+  }
+  .navbar-regular.nav-v6 .navbar-nav > li > a:before {
+    bottom: 0;
+  }
+  .navbar-regular.nav-v6 .navbar-nav > li > a:hover:before,
+  .navbar-regular.nav-v6 .navbar-nav > li > a:focus:before,
+  .navbar-regular.nav-v6 .navbar-nav > .active > a:before,
+  .navbar-regular.nav-v6 .navbar-nav > .active > a:focus:before,
+  .navbar-regular.nav-v6 .navbar-nav > .active > a:hover:before {
+    left: 0;
+    right: 0;
+  }
+  /* cta tabs mobile style */
+  .navbar .navbar-nav > li.cta-nav-tab::after {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #fff;
+    border-color: #000;
+  }
+  .navbar .navbar-nav > li.cta-nav-tab > a {
+    color: #000 !important;
+  }
+  .navbar.nav-scroll .navbar-nav > li.cta-nav-tab::after {
+    background-color: #fff;
+    border-color: #000;
+  }
+  .navbar.nav-scroll .navbar-nav > li.cta-nav-tab > a {
+    color: #000 !important;
+  }
+  .drink-menu .navbar .navbar-nav > li.cta-nav-tab::after {
+    background-color: #fff;
+    border-color: #000;
+  }
+  .drink-menu .navbar .navbar-nav > li.cta-nav-tab > a {
+    color: #000 !important;
+  }
+  .drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab::after {
+    background-color: #fff;
+    border-color: #000;
+  }
+  .drink-menu .navbar.nav-scroll .navbar-nav > li.cta-nav-tab > a {
+    color: #000 !important;
+  }
+  /* END cta tabs mobile style */
+  video#coverVideo {
+    margin-top: 0;
+  }
+  .header.cover-type-video {
+    margin-top: 70px;
+  }
+  .section-header,
+  .section-wrapper h2,
+  .about-us-v8-content .text-wrapper h2,
+  .about-us-v7-content .text-wrapper h2,
+  .about-us-v6-content .text-wrapper h2,
+  .specials-v3.home-specials .section-header,
+  .events-wrapper .events .section-header,
+  .specials h1,
+  .events-container h1,
+  .about-us-page .about-us-s1-content h2,
+  .about-us-s4-wrapper h2,
+  .custom-modal .newsletter-popup .section-header {
+    font-size: 2.3em;
+  }
+  .about-us-v8-content .text-wrapper h3,
+  .about-us-v8-content .text-wrapper .text-holder h2,
+  .custom_html_1-section h3,
+  .custom_html_2-section h3,
+  .tmt-section h3,
+  .reviews-v2-wrapper h3,
+  .map-newsletter h2:not(.section-header) {
+    font-size: 1.2em;
+  }
+  p {
+    font-size: 1.1em;
+  }
+  .navbar-fixed-bottom.nav-v1 .bottom-list-item a {
+    text-transform: uppercase;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    padding: 15px 5px;
+  }
+  .on-cover-content .section-wrapper .section-header,
+  .uk-overlay-panel h2 {
+    margin-top: 0;
+    font-size: 2em;
+  }
+  .on-cover-content .buttons-group-holder a.custom-temp-btn,
+  .uk-overlay-panel .buttons-group-holder a.custom-temp-btn {
+    min-width: auto;
+  }
+  .banner-section {
+    padding: 13px 0;
+    text-align: center;
+  }
+  .banner-section h2 {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: row-reverse;
+            flex-direction: row-reverse;
+    -ms-flex-wrap: wrap-reverse;
+        flex-wrap: wrap-reverse;
+  }
+  .home-page .banner-section h2 {
+    font-size: 1.1em;
+  }
+  .about-us-v8-content .text-wrapper {
+    text-align: center;
+  }
+  .about-us-v8-content .text-wrapper p {
+    text-align: center !important;
+  }
+  .about-us-v8-content .title-image h2::after,
+  .about-us-v8-content .title-image h2::before {
+    background-position: center !important;
+  }
+  .tmt-section p {
+    font-size: 1.1em;
+  }
+  .reservations-tmt-section .container {
+    padding: 30px 15px;
+    width: 100%;
+  }
+  .order-tmt-section .container {
+    padding: 30px 15px;
+    width: 100%;
+  }
+  .private-parties-tmt-section .container {
+    padding: 30px 15px;
+    width: 100%;
+  }
+  .catering-tmt-section .container {
+    padding: 30px 15px;
+    width: 100%;
+  }
+  .jobs-tmt-section .container {
+    padding: 30px 15px;
+    width: 100%;
+  }
+  .gallery-carousel-menu-wrapper .info p {
+    font-size: 1.1em;
+  }
+  .gallery-carousel-menu-wrapper .info p.menu-item-title {
+    font-size: 1.1em;
+  }
+  .events-v3-wrapper .item-text,
+  .events-v3-wrapper .item-text h3,
+  .events-v3-wrapper .item-text .event-main-text,
+  .events-v3-wrapper .item-text p {
+    text-align: center !important;
+  }
+  .events-v3-wrapper .item-image img {
+    margin: 0 auto;
+  }
+  .events-v3-wrapper .item-text h3 {
+    font-size: 1.4em;
+  }
+  .events-v3-wrapper .item-text .event-main-text,
+  .events-v3-wrapper .item-text p {
+    font-size: 1.1em;
+  }
+  .custom_html_1-section {
+    padding: 2em 0;
+  }
+  .custom_html_1-section .container,
+  .custom_html_1-section h2 {
+    text-align: center;
+  }
+  .custom_html_1-section p {
+    text-align: center !important;
+  }
+  .custom_html_2-section {
+    padding: 2em 0;
+  }
+  .custom_html_2-section .container,
+  .custom_html_2-section h2 {
+    text-align: center;
+  }
+  .custom_html_2-section p {
+    text-align: center !important;
+  }
+  .reviews-v2-wrapper h4 {
+    font-size: 1em;
+  }
+  .reviews-v2-wrapper .review-text p {
+    font-size: 1em;
+  }
+  .googlemap-v3-wrapper .map-item.map-newsletter {
+    min-height: 440px;
+  }
+  .map-newsletter .text-wrapper .text-content {
+    top: -10px;
+  }
+  .map-newsletter .sph-email-subscription h2,
+  .map-newsletter .sph-email-subscription p,
+  .custom-modal .newsletter-popup .sph-email-subscription h2,
+  .custom-modal .newsletter-popup .sph-email-subscription label h2,
+  .custom-modal .newsletter-popup .sph-email-subscription p,
+  .custom-modal .newsletter-popup .sph-email-subscription label p {
+    font-size: 1.1em;
+  }
+  .newsletter-section .newsletter-content-holder {
+    padding: 2em 0;
+  }
+  .newsletter-section {
+    min-height: 450px;
+  }
+  .sph-response-message {
+    font-size: 1.3em;
+  }
+  .contact-v3 .container {
+    text-align: center;
+  }
+  .footer-v2-wrapper p {
+    font-size: 1.1em;
+  }
+  .footer-v2-wrapper a {
+    font-size: 1em;
+  }
+  .about-page-content {
+    padding-top: 0;
+  }
+  .about-us-s1-wrapper {
+    margin-top: 0;
+  }
+  .about-us-page .about-us-s1-content img {
+    max-width: 70px;
+  }
+  .food-menu-page .food-menu-v2-wrapper,
+  .drink-menu-page .drink-menu-v2-wrapper {
+    padding-top: 45px;
+  }
+  .food-menu-nav .food-menu-nav-item,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item {
+    padding: 7px 20px;
+    border: none;
+  }
+  .food-menu-nav .food-menu-nav-item:hover,
+  .food-menu-nav .food-menu-nav-item:focus,
+  .food-menu-nav .food-menu-nav-item.active,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active {
+    border: none;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+  .food-menu-nav .food-menu-nav-item {
+    border-bottom: 2px solid #fff;
+  }
+  .food-menu-nav .food-menu-nav-item:hover,
+  .food-menu-nav .food-menu-nav-item:focus,
+  .food-menu-nav .food-menu-nav-item.active {
+    border-bottom: 2px solid #fff;
+  }
+  .food-menu-nav li.food-menu-nav-li:first-of-type .food-menu-nav-item {
+    border-top: 2px solid #fff;
+  }
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item {
+    border-bottom: 2px solid #fff;
+  }
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+  .food-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active {
+    border-bottom: 2px solid #fff;
+  }
+  .food-menu-v2-wrapper .food-menu-nav li.food-menu-nav-li:first-of-type .food-menu-nav-item {
+    border-top: 2px solid #fff;
+  }
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item {
+    border-bottom: 2px solid #fff;
+  }
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:hover,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item:focus,
+  .drink-menu-v2-wrapper .food-menu-nav .food-menu-nav-item.active {
+    border-bottom: 2px solid #fff;
+  }
+  .drink-menu-v2-wrapper .food-menu-nav li.food-menu-nav-li:first-of-type .food-menu-nav-item {
+    border-top: 2px solid #fff;
+  }
+  .drink-menu .food-menu-page h2,
+  .drink-menu .drink-menu-page h2 {
+    font-size: 1.6em;
+  }
+  .food-menu-grid h3,
+  .food-menu-grid .food-item-title,
+  .food-menu-grid .food-price {
+    font-size: 1.1em;
+  }
+  .food-menu-grid p,
+  .food-menu-grid .food-item-description {
+    font-size: 1.05em;
+  }
+  .food-menu-page .drink-menu-v2-wrapper .food-menu-grid-item-content {
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+    -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+  }
+  .events-container .container {
+    margin-bottom: 150px;
+  }
+  .events-container h2 {
+    font-size: 1.5em;
+  }
+  .events-container .event-main-text,
+  .events-container .event-info-text p,
+  .events-container .event-time {
+    font-size: 1.1em;
+  }
+  .events-calendar .calendar-slider-nav .events-slider-month-year {
+    font-size: 1.5em;
+  }
+  /* Catering custom page with menu */
+  .party.catering .food-menu-nav .food-menu-nav-item {
+    border: none;
+    border-bottom: 2px solid #fff;
+  }
+  .party.catering .food-menu-nav .food-menu-nav-item:hover,
+  .party.catering .food-menu-nav .food-menu-nav-item:focus,
+  .party.catering .food-menu-nav .food-menu-nav-item.active {
+    border: none;
+    border-bottom: 2px solid #fff;
+  }
+  .party.catering .food-menu-nav li.food-menu-nav-li:first-of-type .food-menu-nav-item {
+    border-top: 2px solid #fff;
+  }
+  /* Catering custom page with menu end */
+  .tmt-page.party-background.drink-menu .pagecontent {
+    padding-top: 0;
+  }
+  .drink-menu .pagecontent {
+    padding-top: 70px;
+  }
+  .empty-content-message h2,
+  .empty-content-message p,
+  .food-menu-page .empty-content-message h2,
+  .food-menu-page .empty-content-message p {
+    font-size: 1.1em;
+  }
+}
+@media (max-width: 320px) {
+  .navbar-regular.nav-v8 .navbar-nav > li > a {
+    font-size: 1.4em;
+  }
+  .section-header,
+  .section-wrapper h2,
+  .about-us-v8-content .text-wrapper h2,
+  .about-us-v7-content .text-wrapper h2,
+  .about-us-v6-content .text-wrapper h2,
+  .specials-v3.home-specials .section-header,
+  .events-wrapper .events .section-header,
+  .specials h1,
+  .events-container h1,
+  .about-us-page .about-us-s1-content h2,
+  .about-us-s4-wrapper h2,
+  .custom-modal .newsletter-popup .section-header {
+    font-size: 1.8em;
+  }
+  .about-us-v8-content .text-wrapper h3,
+  .about-us-v8-content .text-wrapper .text-holder h2,
+  .custom_html_1-section h3,
+  .custom_html_2-section h3,
+  .tmt-section h3,
+  .reviews-v2-wrapper h3,
+  .map-newsletter h2:not(.section-header) {
+    font-size: 1.1em;
+  }
+  .navbar-fixed-bottom.nav-v1 .bottom-list-item a {
+    font-size: 12px;
+  }
+  .on-cover-content .section-wrapper .section-header,
+  .uk-overlay-panel h2 {
+    font-size: 1.8em;
+  }
+  .footer-v2-wrapper a {
+    font-size: 0.9em;
+  }
+  .empty-content-message h2,
+  .empty-content-message p,
+  .food-menu-page .empty-content-message h2,
+  .food-menu-page .empty-content-message p {
+    font-size: 1.1em;
+  }
+}
+/* START website specific style */
+.events-calendar .events-calendar-toolbar .custom-temp-btn:focus .events-calendar-toolbar-item-select,
+.events-calendar .events-calendar-toolbar .custom-temp-btn:hover .events-calendar-toolbar-item-select {
+  background-image: linear-gradient(45deg, transparent 50%, #fff 50%), linear-gradient(135deg, #fff 50%, transparent 50%) !important;
+}
+
+.events-calendar .events-calendar-toolbar select.events-calendar-toolbar-item-select:hover,
+.events-calendar .events-calendar-toolbar select.events-calendar-toolbar-item-select:focus {
+  background-image: linear-gradient(45deg, transparent 50%, #000 50%), linear-gradient(135deg, #000 50%, transparent 50%) !important;
+}
+
+.custom_html_1-section {
+  padding: 0;
+  padding-bottom: 50%;
+}
+
+/* About Us page fix - Start */
+.about-us-page .uk-cover-background {
+  -webkit-box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.3);
+          box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.3);
+}
+
+.about-us-page .uk-slidenav-contrast,
+.about-us-page .uk-slidenav-contrast:focus {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.about-us-page .uk-slidenav-contrast:hover {
+  color: #fff;
+}
+
+.about-us-page .uk-slidenav-contrast.uk-slidenav:focus-visible {
+  outline-color: #fff;
+}
+
+.about-us-page .uk-dotnav-contrast > * > * {
+  background: transparent;
+  border: 1px solid #fff;
+  opacity: 1;
+}
+
+.about-us-page .uk-dotnav-contrast > .uk-active > *,
+.about-us-page .uk-dotnav-contrast > * > :focus,
+.about-us-page .uk-dotnav-contrast > * > :hover {
+  background: #fff;
+  border: 1px solid #fff;
+  opacity: 1;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+
+.about-us-page .uk-dotnav-contrast.uk-dotnav a:focus-visible {
+  outline-color: #fff;
+}
+
+/* About Us page fix - End */
+/* Catering page style - Start */
+.catering .food-menu-nav .custom-temp-btn.active {
+  border: 2px solid #fff;
+}
+
+/* Catering page style - End */
+/* Private Dining page style - Start */
+.private-dining-page::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  background-image: url("https://static.spotapps.co/website_images/ab_websites/75806_website_v1/private_dining_pg_back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  -webkit-filter: grayscale(0.5) opacity(0.2);
+          filter: grayscale(0.5) opacity(0.2);
+}
+.private-dining-page .image-cards {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  gap: 20px;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  margin: 40px 0;
+}
+.private-dining-page .image-card {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 450px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #9C1C1F;
+}
+.private-dining-page .image-card .image-holder {
+  max-width: 100%;
+  overflow: hidden;
+}
+.private-dining-page .image-card .image-holder img {
+  max-width: 500px;
+}
+.private-dining-page .image-card .custom-temp-btn {
+  padding: 8px 10px;
+}
+.private-dining-page .booking-section {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.private-dining-page .text-content {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 40px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.private-dining-page .contact-info {
+  background-color: #9C1C1F;
+  padding: 20px;
+  border-radius: 10px;
+}
+.private-dining-page .contact-info a {
+  color: #fff;
+}
+
+/* Private Dining page style - End */
+/* Travel and Tour Information page style - Start */
+.trave-and-tour-information-page::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  background-image: url("https://static.spotapps.co/website_images/ab_websites/75806_website_v1/travel_and_tour_pg_back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  -webkit-filter: grayscale(0.5) opacity(0.2);
+          filter: grayscale(0.5) opacity(0.2);
+}
+.trave-and-tour-information-page .info-container {
+  background: rgba(255, 0, 0, 0.46);
+  border: 3px rgba(255, 80, 80, 0.21) solid;
+  backdrop-filter: blur(25px);
+  border-radius: 16px;
+  padding: 8px;
+  width: 450px;
+  margin: 0 auto;
+}
+.trave-and-tour-information-page .name-container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 100%;
+}
+.trave-and-tour-information-page .name {
+  margin: 0;
+  color: #fff;
+  font-weight: 900;
+}
+.trave-and-tour-information-page .description {
+  font-weight: 200px;
+  color: #fff;
+}
+.trave-and-tour-information-page .link-wrapper {
+  margin-top: 16px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 6px;
+}
+.trave-and-tour-information-page .link-wrapper > a {
+  background: #fff;
+  color: #000;
+  border-radius: 16px;
+  padding: 8px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 700;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+.trave-and-tour-information-page .link-wrapper > a:hover {
+  scale: 1.01;
+  background: #000;
+  color: #fff;
+}
+.trave-and-tour-information-page .link-wrapper > a:active {
+  scale: 0.99;
+}
+
+/* Travel and Tour Information page style - End */
+li.drop-down-link .sub-menu a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1200px) {
+  li.drop-down-link .sub-menu a {
+    font-size: 0.75em;
+  }
+}
+@media (max-width: 1023px) {
+  li.drop-down-link .sub-menu a {
+    font-size: 0.65em;
+  }
+}
+@media (max-width: 767px) {
+  .navbar-fixed-bottom.nav-v1 .bottom-list-item a:hover,
+  .navbar-fixed-bottom.nav-v1 .bottom-list-item a:focus {
+    -webkit-text-decoration: 2px underline;
+            text-decoration: 2px underline;
+    text-underline-offset: 5px;
+  }
+  .private-dining-page .text-content {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .private-dining-page .booking-section {
+    margin-top: 30px;
+    text-align: center;
+  }
+  .trave-and-tour-information-page {
+    padding-top: 40px;
+  }
+  .trave-and-tour-information-page .info-container {
+    width: 100% !important;
+  }
+}
